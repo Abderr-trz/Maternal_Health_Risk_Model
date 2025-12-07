@@ -1,0 +1,2 @@
+# Ce fichier permet de garder le dossier processed/ dans Git
+# Les données nettoyées seront générées ici par 1_prepare_data.py
